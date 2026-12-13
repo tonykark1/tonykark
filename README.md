@@ -22,7 +22,7 @@ I build reproducible research in R and Python on market and counterparty risk, v
 
 | Project | Result | Stack |
 |---|---|---|
-| [dml-time-series-replication](https://github.com/tonykark1/dml-time-series-replication) | Audited replication of time-series double machine learning (*Econometrics Journal* 2026). The second stage matches the published coefficients to 1e-15, and 15 paper-versus-code discrepancies are documented. | R, glmnet, HAC |
+| [dml-time-series-replication](https://github.com/tonykark1/dml-time-series-replication) | Audited replication of time-series double machine learning (*Econometrics Journal* 2026). The second stage matches every published coefficient to within 1e-14, and 15 paper-versus-code discrepancies are documented. | R, glmnet, HAC |
 | [greece-bank-capital-dml](https://github.com/tonykark1/greece-bank-capital-dml) | Applies that estimator to Greek bank capital. The placebo and simulation coverage checks (83–86%) argue against a causal reading, and the study says so. | R, ECB/Eurostat data |
 
 #### Systematic and energy
